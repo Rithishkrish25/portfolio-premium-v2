@@ -8,7 +8,20 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Rithish Krishna A — Full Stack Developer + AI Engineer">
 <meta property="og:description" content="Premium websites, AI chatbots and full-stack products. 6 featured live products. Hire on WhatsApp.">
-<meta property="og:image" content="assets/portrait.jpg">
+<meta property="og:url" content="https://portfolio-premium-v2-pheonix17.vercel.app/">
+<meta property="og:image" content="https://portfolio-premium-v2-pheonix17.vercel.app/assets/portrait.jpg">
+<link rel="preload" as="image" href="assets/portrait.jpg" fetchpriority="high">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","name":"Rithish Krishna A","jobTitle":"Full Stack Developer + AI Engineer","email":"vkrithish25@gmail.com","telephone":"+91 80723 92551","address":{"@type":"PostalAddress","addressLocality":"Rajapalayam","addressRegion":"Tamil Nadu","addressCountry":"IN"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Ramco Institute of Technology"},"sameAs":["https://github.com/Rithishkrish25","https://www.linkedin.com/in/rithish-krishna-dev/"],"knowsLanguage":["Tamil","English","Telugu"]},
+{"@type":"ProfessionalService","name":"Rithish Krishna A — Websites, AI Chatbots & Tutoring","url":"https://portfolio-premium-v2-pheonix17.vercel.app/","telephone":"+91 80723 92551","email":"vkrithish25@gmail.com","priceRange":"₹299–₹7,999+","areaServed":"India (remote)","address":{"@type":"PostalAddress","addressLocality":"Rajapalayam","addressRegion":"Tamil Nadu","addressCountry":"IN"},"makesOffer":[
+{"@type":"Offer","name":"Premium website for small businesses","priceSpecification":{"@type":"PriceSpecification","minPrice":6999,"priceCurrency":"INR"}},
+{"@type":"Offer","name":"Google Business Profile setup","price":499,"priceCurrency":"INR"},
+{"@type":"Offer","name":"Google Business Profile + WhatsApp Catalogue combo","price":999,"priceCurrency":"INR"},
+{"@type":"Offer","name":"AI chatbot / RAG MVP","priceSpecification":{"@type":"PriceSpecification","minPrice":7999,"priceCurrency":"INR"}},
+{"@type":"Offer","name":"React / Next.js bug fixes","priceSpecification":{"@type":"PriceSpecification","minPrice":1499,"priceCurrency":"INR"}},
+{"@type":"Offer","name":"Online coding tutoring (first demo free)","price":299,"priceCurrency":"INR"}]}]}
+</script>
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213D'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23FAF6EE' text-anchor='middle'%3ER%3C/text%3E%3Ccircle cx='48' cy='16' r='5' fill='%23D97706'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -474,6 +487,35 @@ form{background:linear-gradient(165deg,rgba(255,253,248,.96),#FBF3E1);border-rad
 .contact-row{border-radius:20px}
 .to-top{display:inline-flex;align-items:center;gap:8px;font-weight:800;text-decoration:none;color:var(--amber)}
 @media(max-width:900px){.tint{margin:0 8px;border-radius:30px}.vannam-card{left:-2px;bottom:52px;width:166px}.badge-card{bottom:96px}.demo-badge{top:16px;right:16px}}
+
+/* quick wins: routing, case studies, terms, sticky mobile bar */
+.recruiter-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px}
+.recruiter-row span{font-family:var(--mono);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.btn-sm{padding:9px 18px;font-size:.86rem}
+.case-lines{display:grid;gap:9px;margin-bottom:18px}
+.case-lines p{color:var(--muted);font-size:.95rem}
+.case-lines b{display:inline-block;font-family:var(--mono);font-size:.66rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#9A4408;background:var(--amber-soft);border-radius:6px;padding:2px 8px;margin-right:8px;vertical-align:2px}
+.case-lines .result{color:var(--ink2);font-weight:600}
+.svc-terms{font-size:.83rem;color:var(--muted);font-weight:600;line-height:1.55;margin:-6px 0 16px}
+.svc-terms b{color:var(--ink2)}
+.eyebrow,.card .problem,.trust-line b,.portrait-frame figcaption em{color:#9A4408}
+.portrait-zone:hover .spin-badge svg{animation-play-state:paused}
+.vannam-card{left:-68px;bottom:118px}
+html{overflow-x:hidden}
+.portrait-frame figcaption{flex-direction:column;align-items:flex-end;gap:1px;text-align:right}
+@media(max-width:900px){.hero-copy .avail{order:1;align-self:flex-start}.hero-copy .recruiter-row{order:7}.hero-copy .proof{order:8}}
+.sticky-bar{display:none}
+@media(max-width:640px){
+  .wa-float{display:none}
+  .sticky-bar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:65;display:flex;gap:10px;padding:10px;background:rgba(255,253,248,.94);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:20px;box-shadow:0 22px 44px -16px rgba(20,33,61,.45);transform:translateY(140%);transition:transform .45s cubic-bezier(.22,1,.36,1)}
+  .sticky-bar.show{transform:none}
+  .sticky-bar a{flex:1;min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:14px;font-weight:800;font-size:.95rem;text-decoration:none}
+  .sticky-bar .sb-wa{background:var(--wa);color:#fff}
+  .sticky-bar .sb-call{background:var(--ink);color:var(--ivory)}
+  .sticky-bar svg{width:19px;height:19px;fill:currentColor}
+  .vannam-card{left:-8px;bottom:96px}
+}
+@media(prefers-reduced-motion:reduce){.sticky-bar{transition:none}}
 </style>
 </head>
 <body>
@@ -496,7 +538,7 @@ form{background:linear-gradient(165deg,rgba(255,253,248,.96),#FBF3E1);border-rad
   <div class="hero-ghost" aria-hidden="true">RITHISH</div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <span class="avail reveal in"><i></i>Rajapalayam, Tamil Nadu · Available for projects</span>
+      <span class="avail reveal in"><i></i>Open for freelance projects + internships · Rajapalayam, TN · Remote</span>
       <h1>Rithish Krishna A builds <span class="accent">products people actually use.</span></h1>
       <p class="role" aria-label="Full Stack Developer and AI Engineer">I work as a <span class="rot" id="role-word">Full Stack Developer</span></p>
       <p class="lede">I design and ship <strong>premium websites, AI chatbots and full-stack platforms</strong> — from a design tool with <strong>1,12,585 templates</strong> to a college ERP and a QR warranty system. Every project below is <strong>live — click and try it.</strong></p>
@@ -506,6 +548,10 @@ form{background:linear-gradient(165deg,rgba(255,253,248,.96),#FBF3E1);border-rad
         <a class="btn btn-wa" href="https://wa.me/918072392551?text=Hi%20Rithish%2C%20I%20saw%20your%20portfolio.%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.8 11.8 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41"/></svg>
           Hire Me on WhatsApp</a>
+      </div>
+      <div class="recruiter-row"><span>Recruiters</span>
+        <a class="btn btn-sm" href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+        <a class="btn btn-sm" href="https://github.com/Rithishkrish25" target="_blank" rel="noopener">GitHub</a>
       </div>
       <div class="proof" aria-label="Proof points">
         <div><b data-count="8.2" data-dec="1">8.2</b><span>CGPA</span></div>
@@ -562,7 +608,7 @@ form{background:linear-gradient(165deg,rgba(255,253,248,.96),#FBF3E1);border-rad
     <div class="sec-head reveal">
       <span class="eyebrow">02 — Selected Work</span>
       <h2>Six live products. <span class="accent">Zero mockups.</span></h2>
-      <p>Real screenshots of real deployed products. Open any demo — what you see is what I built and shipped.</p>
+      <p>Real screenshots of real deployed products. All six are <strong>self-built live products</strong> — not client work, and labelled honestly. Open any demo — what you see is what I built and shipped.</p>
     </div>
     <div class="work-grid">
 
@@ -571,8 +617,11 @@ form{background:linear-gradient(165deg,rgba(255,253,248,.96),#FBF3E1);border-rad
         <div class="card-body">
           <p class="card-num"><span>01 — Design Platform</span><em>2026</em></p>
           <h3>Vannam Studio</h3>
-          <p class="problem">Small businesses need Canva-level design without Canva-level cost.</p>
-          <p class="built">A full design platform I built end to end — drag-and-drop editor, <strong>1,12,585 templates</strong>, <strong>61 tools</strong>, user accounts and cloud projects, with HD export and no watermark.</p>
+          <div class="case-lines">
+            <p><b>Problem</b>Small businesses need Canva-level design without Canva-level cost.</p>
+            <p><b>Built</b>A full design platform, end to end — drag-and-drop editor, user accounts, cloud projects and AI images.</p>
+            <p class="result"><b>Result</b>Live with <strong>1,12,585 templates</strong> and <strong>61 tools</strong>, HD export with no watermark.</p>
+          </div>
           <div class="tags"><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>AI Images</span></div><div class="stat-chips"><span>1,12,585 templates</span><span>61 tools</span><span>No watermark</span></div>
           <div class="spacer"></div>
           <a class="demo-link" href="https://vannam-studio-pheonix17.vercel.app" target="_blank" rel="noopener">Live Demo
@@ -585,8 +634,11 @@ form{background:linear-gradient(165deg,rgba(255,253,248,.96),#FBF3E1);border-rad
         <div class="card-body">
           <p class="card-num"><span>02 — QR · After-Sales</span><em>2026</em></p>
           <h3>WarrantyOS</h3>
-          <p class="problem">Paper warranty cards get lost; service claims become arguments.</p>
-          <p class="built">QR-based warranty &amp; after-sales platform — scan the code on a product to register, check validity and raise a service request.</p>
+          <div class="case-lines">
+            <p><b>Problem</b>Paper warranty cards get lost; service claims become arguments.</p>
+            <p><b>Built</b>QR-based warranty &amp; after-sales platform — register a product, check validity and raise a service request from one scan.</p>
+            <p class="result"><b>Result</b>Live QR flow — open the demo and try the full register → check → claim journey.</p>
+          </div>
           <div class="tags"><span>Next.js</span><span>PostgreSQL</span><span>QR System</span></div>
           <div class="spacer"></div>
           <a class="demo-link" href="https://warrantyos-two.vercel.app" target="_blank" rel="noopener">Live Demo
@@ -599,8 +651,11 @@ form{background:linear-gradient(165deg,rgba(255,253,248,.96),#FBF3E1);border-rad
         <div class="card-body">
           <p class="card-num"><span>03 — College ERP</span><em>2026</em></p>
           <h3>CampusGen AI</h3>
-          <p class="problem">Colleges run attendance, fees and results across scattered registers.</p>
-          <p class="built">A college ERP connecting students, faculty and parents on one record — attendance, timetable, quizzes, results, hall tickets and fees.</p>
+          <div class="case-lines">
+            <p><b>Problem</b>Colleges run attendance, fees and results across scattered registers.</p>
+            <p><b>Built</b>A college ERP connecting students, faculty and parents on one record — attendance, timetable, quizzes, results, hall tickets and fees.</p>
+            <p class="result"><b>Result</b>v12 live — and a college has asked for it.</p>
+          </div>
           <div class="tags"><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span></div>
           <div class="spacer"></div>
           <a class="demo-link" href="https://campusgen-ai-zeta.vercel.app" target="_blank" rel="noopener">Live Demo
@@ -670,6 +725,7 @@ form{background:linear-gradient(165deg,rgba(255,253,248,.96),#FBF3E1);border-rad
         <p>A fast, mobile-first website that makes a small business look established — and turns visitors into enquiries.</p>
         <div class="mock" aria-hidden="true"><div class="mock-bar"><i></i><i></i><i></i><span>yourbusiness.in</span></div><div class="mock-body"><b>Your business, <em>looking premium</em> online.</b><div class="mock-lines"><i></i><i></i><i></i></div><span class="mock-cta">Chat on WhatsApp</span></div></div><ul><li>Mobile-first, premium design</li><li>WhatsApp enquiry button</li><li>Fast loading, Google-ready</li></ul>
         <div class="price"><small>Starting from</small><b>₹6,999</b></div>
+        <p class="svc-terms"><b>Timeline:</b> 5–7 days · <b>Payment:</b> 50% advance, balance at launch · Domain/hosting extra at actuals · 14-day bug-fix support after launch</p>
         <a class="btn btn-wa" href="https://wa.me/918072392551?text=Hi%20Rithish%2C%20I%20want%20a%20premium%20website%20for%20my%20business%20(starting%20%E2%82%B96%2C999).%20Please%20share%20details." target="_blank" rel="noopener">Enquire on WhatsApp</a>
         <a class="mail-alt" href="mailto:vkrithish25@gmail.com?subject=Website%20enquiry%20(starting%20%E2%82%B96%2C999)&body=Hi%20Rithish%2C%0A%0AI%20want%20a%20premium%20website%20for%20my%20business.%20Please%20share%20details.">or email instead</a>
       </article>
@@ -680,6 +736,7 @@ form{background:linear-gradient(165deg,rgba(255,253,248,.96),#FBF3E1);border-rad
         <p>Get found on Google Maps and Search when nearby customers look for what you sell.</p>
         <ul><li>Profile setup &amp; verification help</li><li>Photos, hours, services listed</li><li>Add WhatsApp Catalogue in combo</li></ul>
         <div class="price"><small>Fixed price</small><b>₹499</b><span class="alt"><strong>Best value:</strong> Google + WhatsApp Catalogue combo — ₹999</span></div>
+        <p class="svc-terms"><b>Timeline:</b> done in 2–3 days · Google verification depends on Google's review · You provide photos &amp; business details</p>
         <a class="btn btn-wa" href="https://wa.me/918072392551?text=Hi%20Rithish%2C%20I%20want%20Google%20Business%20Profile%20setup%20(%E2%82%B9499)%20%2F%20combo%20(%E2%82%B9999).%20Please%20share%20details." target="_blank" rel="noopener">Enquire on WhatsApp</a>
         <a class="mail-alt" href="mailto:vkrithish25@gmail.com?subject=Google%20Business%20Profile%20setup%20(%E2%82%B9499%2F%E2%82%B9999)&body=Hi%20Rithish%2C%0A%0AI%20want%20Google%20Business%20Profile%20setup.%20Please%20share%20details.">or email instead</a>
       </article>
@@ -690,6 +747,7 @@ form{background:linear-gradient(165deg,rgba(255,253,248,.96),#FBF3E1);border-rad
         <p>A chatbot trained on your business documents that answers customer questions instantly, day and night.</p>
         <ul><li>Answers from your own content</li><li>Website-ready chat widget</li><li>Working MVP, not a slideshow</li></ul>
         <div class="price"><small>Starting from</small><b>₹7,999</b></div>
+        <p class="svc-terms"><b>Timeline:</b> MVP in 7–10 days · <b>Payment:</b> 50% advance, balance at launch · AI usage costs extra at actuals · 14-day bug-fix support</p>
         <a class="btn btn-wa" href="https://wa.me/918072392551?text=Hi%20Rithish%2C%20I%20want%20an%20AI%20chatbot%20%2F%20RAG%20MVP%20(starting%20%E2%82%B97%2C999).%20Please%20share%20details." target="_blank" rel="noopener">Enquire on WhatsApp</a>
         <a class="mail-alt" href="mailto:vkrithish25@gmail.com?subject=AI%20chatbot%20%2F%20RAG%20MVP%20enquiry%20(starting%20%E2%82%B97%2C999)&body=Hi%20Rithish%2C%0A%0AI%20want%20an%20AI%20chatbot%20for%20my%20business.%20Please%20share%20details.">or email instead</a>
       </article>
@@ -700,6 +758,7 @@ form{background:linear-gradient(165deg,rgba(255,253,248,.96),#FBF3E1);border-rad
         <p>Your site is broken, slow or looks unfinished? I find the issue, fix it, and polish the interface.</p>
         <ul><li>Bug fixes &amp; error resolution</li><li>Responsive / mobile fixes</li><li>UI polish to a premium finish</li></ul>
         <div class="price"><small>Starting from</small><b>₹1,499</b></div>
+        <p class="svc-terms"><b>Quote after seeing the issue</b> — fixed price before I start · Most fixes done in 1–3 days</p>
         <a class="btn btn-wa" href="https://wa.me/918072392551?text=Hi%20Rithish%2C%20I%20need%20React%20%2F%20Next.js%20bug%20fixes%20(starting%20%E2%82%B91%2C499).%20Please%20share%20details." target="_blank" rel="noopener">Enquire on WhatsApp</a>
         <a class="mail-alt" href="mailto:vkrithish25@gmail.com?subject=React%20%2F%20Next.js%20bug%20fix%20enquiry%20(starting%20%E2%82%B91%2C499)&body=Hi%20Rithish%2C%0A%0AI%20need%20help%20fixing%20my%20React%20%2F%20Next.js%20site.%20Please%20share%20details.">or email instead</a>
       </article>
@@ -710,6 +769,7 @@ form{background:linear-gradient(165deg,rgba(255,253,248,.96),#FBF3E1);border-rad
         <p>One-to-one online classes in Tamil or English — concepts explained simply, with practice, not just theory.</p>
         <ul><li>Python, Java, JavaScript, SQL</li><li>Web Development &amp; React</li><li>Tamil / English / Telugu (basic)</li></ul>
         <div class="price"><small>Per hour</small><b>₹299</b><span class="alt">First demo class free</span></div>
+        <p class="svc-terms"><b>First demo free</b> · Pay per class after that · Reschedule with a WhatsApp message</p>
         <a class="btn btn-wa" href="https://wa.me/918072392551?text=Hi%20Rithish%2C%20I%20want%20online%20coding%20tutoring%20(%E2%82%B9299%2Fhour%2C%20first%20demo%20free).%20Please%20share%20details." target="_blank" rel="noopener">Book Free Demo</a>
         <a class="mail-alt" href="mailto:vkrithish25@gmail.com?subject=Coding%20tutoring%20enquiry%20(%E2%82%B9299%2Fhour)&body=Hi%20Rithish%2C%0A%0AI%20want%20online%20coding%20tutoring.%20Please%20share%20details.">or email instead</a>
       </article>
@@ -725,7 +785,7 @@ form{background:linear-gradient(165deg,rgba(255,253,248,.96),#FBF3E1);border-rad
       </article>
 
     </div>
-    <p class="trust-line">✦ Quote fixed before work starts &nbsp;·&nbsp; <b>You see a live preview before final payment</b> &nbsp;·&nbsp; Support on WhatsApp after launch</p>
+    <p class="trust-line">✦ Quote fixed before work starts &nbsp;·&nbsp; <b>You see a live preview before final payment</b> &nbsp;·&nbsp; 14-day bug-fix support after launch · Support on WhatsApp</p>
     <div class="process">
       <div class="step reveal"><span class="n">01</span><h3>WhatsApp chat</h3><p>Tell me what you need in simple words — Tamil or English.</p></div>
       <div class="step reveal" style="--d:.08s"><span class="n">02</span><h3>Fixed quote</h3><p>You get a clear price and timeline before any work starts.</p></div>
@@ -801,6 +861,10 @@ form{background:linear-gradient(165deg,rgba(255,253,248,.96),#FBF3E1);border-rad
       <details class="reveal"><summary>How do I start?</summary><p>Tap any WhatsApp button and tell me what you need in simple words — Tamil or English. I'll reply with an honest plan, price and timeline before any work starts.</p></details>
       <details class="reveal"><summary>Is the price final?</summary><p>The prices shown are starting prices. Your exact quote is fixed and agreed before work begins, and you see a live preview before final payment — no surprise charges in between.</p></details>
       <details class="reveal"><summary>Which language can we talk in?</summary><p>Tamil (native) or English, whichever you're comfortable in. I also understand basic Telugu. Explanations stay simple — no jargon.</p></details>
+      <details class="reveal"><summary>How does payment work?</summary><p>For websites and chatbots: 50% advance to start, balance at launch — and you see a live preview before final payment. Small services (Google profile, bug fixes, tutoring) are paid per task/class. Domain, hosting or AI usage, if needed, is extra at actual cost — always told upfront.</p></details>
+      <details class="reveal"><summary>How long will my project take?</summary><p>Google profile setup: 2–3 days. Premium website: 5–7 days. AI chatbot MVP: 7–10 days. Bug fixes: usually 1–3 days after I see the issue. Your exact timeline is fixed in the quote before work starts.</p></details>
+      <details class="reveal"><summary>What if something breaks after launch?</summary><p>Every website/chatbot launch includes 14 days of bug-fix support, and I stay reachable on WhatsApp after that. Small changes are discussed honestly — no surprise bills.</p></details>
+      <details class="reveal"><summary>Are you open to internships?</summary><p>Yes — I'm a Full Stack Intern at Tarcin (Nov 2026 – May 2027) and open to remote internship opportunities alongside. Recruiters: my <a href="resume.pdf" target="_blank" rel="noopener">resume (PDF)</a> and <a href="https://github.com/Rithishkrish25" target="_blank" rel="noopener">GitHub</a> are one tap away in the hero section.</p></details>
       <details class="reveal"><summary>You're a student — will you have time?</summary><p>I'm a 3rd-year B.Tech student and a Full Stack Intern at Tarcin, and I've shipped 6 live products alongside college. I take projects I can genuinely finish, and I'll tell you honestly if your timeline doesn't fit.</p></details>
     </div>
   </div>
@@ -811,7 +875,7 @@ form{background:linear-gradient(165deg,rgba(255,253,248,.96),#FBF3E1);border-rad
     <div class="reveal">
       <span class="eyebrow">08 — Contact</span>
       <h2>Your idea. My build. <span class="accent">Live on the internet.</span></h2>
-      <p class="sub">Fastest reply on WhatsApp. Tell me what you need and your budget — I'll respond with an honest plan, price and timeline.</p>
+      <p class="sub">Fastest reply on WhatsApp — usually within a few hours (college hours may delay it a bit). Tell me what you need and your budget, and I'll respond with an honest plan, price and timeline.</p>
       <div class="contact-rows">
         <a class="contact-row" href="https://wa.me/918072392551?text=Hi%20Rithish%2C%20I%20saw%20your%20portfolio.%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">
           <span class="ic"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.8 11.8 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41"/></svg></span>
@@ -869,6 +933,10 @@ form{background:linear-gradient(165deg,rgba(255,253,248,.96),#FBF3E1);border-rad
   </div>
 </footer>
 
+<div class="sticky-bar" id="sticky-bar">
+  <a class="sb-wa" href="https://wa.me/918072392551?text=Hi%20Rithish%2C%20I%20saw%20your%20portfolio.%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.8 11.8 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41"/></svg>WhatsApp</a>
+  <a class="sb-call" href="tel:+918072392551"><svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>Call</a>
+</div>
 <a class="wa-float" href="https://wa.me/918072392551?text=Hi%20Rithish%2C%20I%20saw%20your%20portfolio.%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Chat with Rithish on WhatsApp">
   <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.8 11.8 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41"/></svg>
   <span>Chat on WhatsApp</span>
@@ -951,6 +1019,19 @@ if(matchMedia('(hover:hover)').matches && !matchMedia('(prefers-reduced-motion: 
 document.querySelectorAll('.budget-chips button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.budget-chips button').forEach(x=>x.classList.remove('sel'));
   b.classList.add('sel');document.getElementById('f-budget').value=b.textContent;}));
+// Sticky mobile bar: show after hero, hide at contact/footer
+(function(){
+  const bar=document.getElementById('sticky-bar');let pastHero=false,atEnd=false;
+  const upd=()=>bar.classList.toggle('show',pastHero&&!atEnd);
+  new IntersectionObserver(es=>es.forEach(e=>{pastHero=!e.isIntersecting&&e.boundingClientRect.top<0;upd()}),{threshold:0}).observe(document.querySelector('.hero'));
+  const endState=new Map();const endIO=new IntersectionObserver(es=>{es.forEach(e=>endState.set(e.target,e.isIntersecting));atEnd=[...endState.values()].some(Boolean);upd()},{threshold:.12});
+  endIO.observe(document.getElementById('contact'));endIO.observe(document.querySelector('footer'));
+})();
+// FAQ aria-expanded sync
+document.querySelectorAll('.faq-list details').forEach(d=>{
+  const sm=d.querySelector('summary');sm.setAttribute('aria-expanded','false');
+  d.addEventListener('toggle',()=>sm.setAttribute('aria-expanded',String(d.open)));
+});
 </script>
 </body>
 </html>

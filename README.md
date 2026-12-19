@@ -45,4 +45,4 @@ python3 -m http.server 8000
 - TeacherOn: https://www.teacheron.com/tutor/flvv
 - UrbanPro: https://www.urbanpro.com/rajapalayam/rithish-krishna/68312849
 
-> Note: project screenshots and portrait (`assets/*.jpg`) are served in the live deployment; they are not in this repo snapshot because the push route is text-only.
+> Note: project screenshots, portrait (`assets/*.jpg`) and `resume.pdf` are served in the live deployment; they are not in this repo snapshot because the push route is text-only.
