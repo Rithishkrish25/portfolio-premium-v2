@@ -919,3 +919,42 @@ footer{background:linear-gradient(180deg,#F6EDD8,#F1E4C6);border-top:1px solid v
   section,.hero{padding:14px 0!important}
   .tint{margin:0}
 }
+
+/* ===== round 6: name/ghost visibility + colouring audit fixes (user feedback 2026-12-20) ===== */
+/* Footer giant name: was pale outline (stroke .42 alpha, fill .07) -> solid ink + bronze foil, reads instantly */
+.foot-ghost{
+  color:var(--ink);
+  -webkit-text-stroke:0;
+  background:linear-gradient(100deg,#14213D 8%,#2A3A5E 42%,#14213D 78%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+  text-shadow:none;
+}
+.foot-ghost em{
+  font-style:italic;
+  background:linear-gradient(100deg,#6E2F07 0%,#9A4408 34%,#B45309 55%,#8A3D08 78%,#6E2F07 100%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+  -webkit-text-stroke:0;
+}
+/* Hero ghost RITHISH: was stroke rgba(180,83,9,.2) barely visible -> strong bronze outline + warm fill */
+.hero-ghost{
+  color:rgba(180,83,9,.14);
+  -webkit-text-stroke:2px rgba(146,64,14,.62);
+  opacity:1;
+}
+@media(max-width:900px){
+  .hero-ghost{opacity:1;-webkit-text-stroke:1.6px rgba(146,64,14,.58);color:rgba(180,83,9,.12)}
+  .foot-ghost{font-size:min(2.9rem,10.6vw)}
+}
+/* Colouring audit fixes */
+.tutor-card .free{color:#F5C877} /* was mint green #7EE2A8 — green reserved for WhatsApp only */
+.about-grid .big::before{color:rgba(180,83,9,.5)} /* quote mark was .28 alpha, washed out */
+.tile .k{opacity:.92} /* small mono labels were faded at .75 */
+.badge-rank span,.stat-card span{opacity:.95}
+.btn-wa,.wa-float,.chat-cta{background:linear-gradient(150deg,#0F7A3E,#0B6332 60%,#09542A)} /* white text now >=5.42:1 everywhere (was 4.42 at lightest stop) */
+.btn-wa:hover{background:linear-gradient(150deg,#0B6332,#09542A)}
+.mock-cta{background:#0F7A3E}
+@media print{
+  .foot-ghost,.foot-ghost em{background:none;-webkit-text-fill-color:#14213D;color:#14213D}
+}
