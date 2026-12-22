@@ -311,8 +311,8 @@ body::before{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;op
 .layer-outline{width:308px;height:408px;right:64px;top:-4px;border:2px solid rgba(217,119,6,.65);transform:translate(calc(var(--px)*.6),calc(var(--py)*.6)) rotate(-4.6deg)}
 .portrait-frame{position:absolute;right:34px;top:16px;width:304px;aspect-ratio:auto;border:none;border-radius:22px;background:var(--paper);padding:13px 13px 12px;box-shadow:0 42px 74px -26px rgba(20,33,61,.48),0 12px 26px -12px rgba(20,33,61,.3);transform:translate(var(--px),var(--py)) rotate(-2deg);overflow:visible;z-index:3}
 .portrait-frame .ph{position:relative;border-radius:14px;overflow:hidden}
-.portrait-frame img{width:100%;aspect-ratio:4/4.55;height:auto;object-fit:cover;object-position:center 18%;filter:sepia(.3) saturate(.8) contrast(1.04) brightness(1.03) hue-rotate(-9deg)}
-.portrait-frame .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(165deg,rgba(217,119,6,.22),transparent 46%,rgba(20,33,61,.2));mix-blend-mode:multiply;pointer-events:none}
+.portrait-frame img{width:100%;aspect-ratio:4/4.55;height:auto;object-fit:cover;object-position:center 18%;filter:contrast(1.02)}
+.portrait-frame .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(165deg,rgba(217,119,6,.08),transparent 46%,rgba(20,33,61,.08));mix-blend-mode:multiply;pointer-events:none}
 .portrait-frame figcaption{display:flex;justify-content:space-between;align-items:center;padding:12px 3px 2px;font-family:var(--mono);font-size:.64rem;font-weight:700;letter-spacing:.13em;color:var(--ink2);text-transform:uppercase}
 .portrait-frame figcaption em{font-style:normal;color:var(--amber)}
 .vannam-card{position:absolute;left:-6px;bottom:74px;width:238px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:8px 8px 10px;box-shadow:0 30px 54px -22px rgba(20,33,61,.45);transform:translate(calc(var(--px)*1.5),calc(var(--py)*1.5)) rotate(-4deg);z-index:4}
